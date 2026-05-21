@@ -1,0 +1,13 @@
+# Server-specific — never commit these
+.env
+sites.txt
+last_status.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log

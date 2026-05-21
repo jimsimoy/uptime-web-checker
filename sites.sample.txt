@@ -1,0 +1,14 @@
+# Uptime check list
+# Format: name|url|type
+#
+# type values:
+#   website  — HTTP/HTTPS check, expects a non-5xx response
+#   couchdb  — CouchDB stack check via GET /, expects {"couchdb":"Welcome"}
+#
+# ── Websites ────────────────────────────────────────────────────────────────
+my-app|https://www.example.com|website
+my-portal|https://portal.example.com|website
+#
+# ── CouchDB Stacks ──────────────────────────────────────────────────────────
+app1-couchdb|http://127.0.0.1:5984|couchdb
+app2-couchdb|http://127.0.0.1:5985|couchdb
