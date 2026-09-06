@@ -1,9 +1,16 @@
-# uptime-web-checker
+# Uptime Web Checker
 
-A lightweight Python uptime monitor for web applications and CouchDB stacks.
-Runs via cron, sends Telegram alerts on state changes, and delivers a daily summary report.
+<div align="center">
 
-**Author:** Jan Ivan Simoy &lt;jimsimoy@gmail.com&gt;
+<img src="https://img.shields.io/badge/python-3.8%2B-blue.svg?style=flat-square" alt="Python 3.8+">
+<a href="https://github.com/jimsimoy/uptime-web-checker/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License: MIT"></a>
+<img src="https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen.svg?style=flat-square" alt="Zero dependencies">
+
+**A lightweight Python uptime monitor for web applications and CouchDB stacks — cron-driven, Telegram alerts on state changes, daily summary report.**
+
+by [Jan Ivan Simoy](https://github.com/jimsimoy)
+
+</div>
 
 ---
 
@@ -27,7 +34,7 @@ Runs via cron, sends Telegram alerts on state changes, and delivers a daily summ
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/uptime-web-checker.git
+git clone https://github.com/jimsimoy/uptime-web-checker.git
 cd uptime-web-checker
 
 python3 -m venv venv
@@ -105,4 +112,4 @@ uptime-web-checker/
 
 ## License
 
-MIT
+[MIT](./LICENSE) — free to use, modify, and distribute.
